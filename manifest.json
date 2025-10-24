@@ -1,11 +1,10 @@
 {
-	"id": "sample-plugin",
-	"name": "Sample Plugin",
+	"id": "obsidian-spinner-wheel",
+	"name": "Spinner Wheel",
 	"version": "1.0.0",
-	"minAppVersion": "0.15.0",
-	"description": "Demonstrates some of the capabilities of the Obsidian API.",
-	"author": "Obsidian",
-	"authorUrl": "https://obsidian.md",
-	"fundingUrl": "https://obsidian.md/pricing",
+	"minAppVersion": "1.9.14",
+	"description": "A plugin for Obsidian that allows you to create a spinner wheel.",
+	"author": "MizarZh",
+	"authorUrl": "https://github.com/MizarZh",
 	"isDesktopOnly": false
 }
